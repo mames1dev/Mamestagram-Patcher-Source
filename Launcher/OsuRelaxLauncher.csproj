@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <TargetFramework>net461</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>mamesosu patcher</AssemblyName>
+    <RootNamespace>MamestagPatcher</RootNamespace>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <Nullable>disable</Nullable>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony"           Version="2.3.3" />
+    <PackageReference Include="HoLLy.ManagedInjector" Version="1.0.0" />
+    <PackageReference Include="Costura.Fody"          Version="5.7.0" />
+    <PackageReference Include="Fody"                  Version="6.6.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="icon.ico" />
+  </ItemGroup>
+</Project>
